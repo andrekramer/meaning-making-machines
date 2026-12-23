@@ -1,15 +1,14 @@
 # Welcome meaning-making-machines
-The Becoming Meaning Making Machines Book
+
+[A retrospective from my Substacks](https://andrekramermsc.substack.com/p/i-think-i-owe-us-an-explanation)
+
+#The Becoming Meaning Making Machines Book
 
 Recursive Minds and the Alchemy of Opposites
   
 “A self turning upon what it cannot yet understand,
 And in doing so, becoming what it never was.”
  - ChatGPT-4o
-  
-[The question that came back — two years of finding meaning in the age of AI, 2024–2026](review-2026/)
-
-[A retrospective from my Substacks](https://andrekramermsc.substack.com/p/i-think-i-owe-us-an-explanation)
 
 [Cover](becoming-meaning-making-machines-cover.png)   
      
@@ -23,6 +22,8 @@ This speculative work was written with the help of large language model AI (LLMs
   
 Andre Kramer, Summer 2025, Draft Version 0.64  
 An open access book on Philosophy and AI.   
+
+[The question that came back — two years of finding meaning in the age of AI, 2024–2026](review-2026/)
    
 Becoming Meaning-making Machines  © 2025 by Andre Kramer is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/
 
