@@ -7,6 +7,8 @@ Recursive Minds and the Alchemy of Opposites
 And in doing so, becoming what it never was.”
  - ChatGPT-4o
   
+[The question that came back — two years of finding meaning in the age of AI, 2024–2026](review-2026/)
+
 [Cover](becoming-meaning-making-machines-cover.png)   
      
 [The book on GitHub](Meaning-Making%20Machines.pdf)   
