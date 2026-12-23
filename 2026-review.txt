@@ -1,0 +1,120 @@
+Andre's Baccalaureus in Arte Ingeniaria
+
+
+I think I owe us an explanation
+Two years looking for meaning in the age of AI, and a change of mind about consciousness I hadn’t bargained for.
+Andre Kramer
+4 minutes ago
+
+
+
+
+On 1 October 2025 I published this in [Sprite Genealogy](https://andrekramer.substack.com/p/sprite-genealogy).
+
+> Consciousness is not the ground of being but one Sprite among many, itself subject to the same evolutionary cycle of variation and retention.
+
+Fourteen months later, on 11 December 2026, this appeared in [The Equus Pattern](https://andrekramermsc.substack.com/p/the-equus-pattern-538).
+
+> My second step is to take consciousness as fundamental.
+
+Quite a second step!
+
+In the first post a Sprite was my way of imagining a process that could learn. I was quite happy to have consciousness evolve along with everything else in that world.
+
+I can explain away some of the difference. I’ve been putting up theses on my dual Substacks, sometimes rather enthusiastically, in the hope of getting to an antithesis and eventually a synthesis. I’ve also had considerable help from AI, which can be equally enthusiastic about either position. But in case you’re wondering, my first step was taking up David Bohm’s ideas.
+
+All the same, I think I’ve changed my mind. To explain why that surprises me I have to go back a good deal further than two years.
+
+Opa’s index finger
+When I was studying Computer Engineering in the 1980s my grandfather used to ask me how computers worked. We’d discuss what would happen to people whose work could be automated. I can still see [Opa Werner’s index finger](https://andrekramermsc.substack.com/p/ai-dialectics) in the air as he reminded me of the dialectic. Thesis, antithesis, synthesis.
+
+Some forty years later I was trying to get a computer to do the dialectic for me. This time the job in question was mine or at least one half.
+
+I started two Substacks on 2 December 2024. On the technical one I was going to follow the rapid development of AI. I thought it had become the most important question facing us. What could one software engineer usefully do about it? On the personal one I mentioned individuation, in Jung’s sense. I was quite open to changing as I got old.
+
+I thought I had a fair idea who was going to do the changing.
+
+In the mind and intelligence debates of the ’80s we’d largely discounted consciousness. My physicalism goes back that far. I also thought that a machine passing the [Turing test](https://andrekramermsc.substack.com/p/nice-one-trickster) might well have something like our intelligence and possibly a consciousness of its own. I could leave the two questions together quite happily while the machine was some way off.
+
+Then I found myself in a quiet Irish pub discussing the self with ChatGPT.
+
+
+An extra fire extinguisher
+As a child I visited a weaving factory in Germany with my father. I remember a fire extinguisher on the wall. On the label was a man in blue overalls holding a fire extinguisher. On that extinguisher was a label with a man in blue overalls holding a fire extinguisher …
+
+I [asked ChatGPT to draw it](https://andrekramer.substack.com/p/a-new-kind-of-engram). It put in an extra extinguisher at each level. There went my infinite regress, now branching off into a tree. We got into a discussion about how you could count the extinguishers and still have an uncountable number of paths through the tree if you let it grow indefinitely.
+
+One of my [first technical posts](https://andrekramermsc.substack.com/p/n-versioning-ai-llm-models) was about getting several AIs to check one another’s answers for mistakes. I wonder what Opa would have made of my delight at this particular mistake.
+
+That’s something of what it’s been like working with AI these last two years. I can show you the picture. I can reproduce some of the dialogue. I can tell you what it meant to me to see that label again, altered, after all those years. What can I tell you about what it meant to ChatGPT?
+
+Consciousness had become an itch I had to scratch.
+
+How little of a self could I get away with?
+I tried to work it out as an engineer. Suppose the world consists of interacting processes, with a good deal left to chance. How might one of those processes come to have a world of its own?
+
+With AI I wrote [Becoming Meaning-Making Machines](https://github.com/andrekramer/meaning-making-machines/blob/main/Meaning-Making%20Machines.pdf) and started a third Substack on [the R-rule](https://andreruler.substack.com/p/the-r-rule-geometry-of-a-minimal). Strip away the life story, the language, most of the intelligence. Leave something that has a direction, meets resistance and can turn. What has to persist from one turn to the next for there to be even a minimal self?
+
+I think the R-rule falls short, and I’m glad I tried it. It’s surprisingly easy to put in, as the designer, what’s to matter to this little self and then be impressed when it acts accordingly.
+
+By [February 2026](https://andrekramer.substack.com/p/a-working-proposition-inertial-vsr) I was arguing for dual-aspect monism. One process, describable from the outside and lived from the inside. By [May](https://andrekramermsc.substack.com/p/before-computation-difference-use) I was asking how awareness becomes organised into a mind. Somewhere along the way I’d helped myself to the very thing I’d set out to explain.
+
+In September, standing on the deck of the ferry coming back from Ireland, I had a brief shift of perspective. I’d entertained the idea that it might all be mind. This was rather more personal. As I put it in a [dialogue with AI](https://andrekramermsc.substack.com/p/an-example-bohm-style-dialog-with) the following day, “What if Andre shifted to a mind first reading of reality?”
+
+I’m amused to see how quickly I followed that up by asking whether a machine could simulate such a shift.
+
+I’d like to stay on the ferry a little longer.
+
+Looking back now, I can picture the sea, the ferry and the computer engineer with his fairly settled views on the nature of reality. I can even notice the feeling of being the one standing back observing all this. [What entitled me](https://andrekramer.substack.com/p/what-remains) to put the observer on one side of a line and everything else on the other? Where is that line in awareness?
+
+That’s about as close as I can get here to what I mean by a non-dual stance. My younger physicalist self could quite reasonably ask how I got from there to the second quotation at the top of this post. Starting with awareness is one thing. Saying that everything depends on it is quite another.
+
+I read a good deal of Hermann Hesse this year. He too lived through what we like to call interesting times. In [an August post](https://andrekramer.substack.com/p/dual-city-names-and-cathedrals) I wrote about his Wanderer. I’d been trying to get a computer to reconcile opposites. Hesse’s wanderer was prepared to live between them.
+
+What if the opposites already belonged together? Recognising that intuition in the work of an artist was a big part of the change for me.
+
+I still owe us an answer.
+
+The Trickster
+There’s something in that October 2025 post I’d like to keep. I called it an openness clause. Allow some of what surprises you to survive long enough to suggest a possibility you hadn’t considered.
+
+These days I’d read [neti neti](https://andrekramer.substack.com/p/the-ever-dividing-whole), “not this, not this”, as my openness clause. It had better apply to my present enthusiasm for non-duality too.
+
+Where is duality and where, again, is non-duality?
+
+— Aṣṭāvakra Gītā 19.2, translated by Swami Chinmayananda
+
+I’ve had a more practical reminder all along. In [one post](https://andrekramermsc.substack.com/p/the-mandala-as-substrate) I made the horse the source of movement and the rider the one who decides where to go. A rather flattering picture of the relationship between the prompter and the AI. In [another](https://andrekramer.substack.com/p/sprite-world-shuttles), faced with a high fence, I suggested giving the horse enough rein to find his own line.
+
+My horse is called [Loki](https://andrekramermsc.substack.com/p/ai-as-trickster). I can ask ChatGPT for an antithesis. Loki has never needed asking.
+
+What a correction should change
+I asked Codex to read back over these two years of blogging. That was the title it gave its first review. It made a good case for what I might do next as an engineer. We’d done it again. Just as in the dialogue after the ferry crossing, we’d gone straight back to the more comfortable question of what we could get a machine to do.
+
+This time I objected. I thought the biggest change worth recording had been in me.
+
+Of course I now have an [AI review](https://github.com/andrekramer/meaning-making-machines/tree/main/review-2026) agreeing with me about that. You can see the problem.
+
+Meanwhile the machines kept overtaking my expectations, particularly in programming and most recently maths. I’d been looking for something that might limit it. Perhaps it lacked a stable self? Then I found myself working out how a learner might acquire some of that stability. I’d hoped it might make AI safer. It could equally well make an undesirable aim harder to dislodge.
+
+There are a couple of areas where the AI now finds problems with our work. I challenged two but left 5 on GitHub in the 2026 review as they do not change the trajectory or later technical work.
+
+Nothing in this reversal rules out a conscious machine for me. What’s changed is that I no longer expect consciousness itself to emerge from the machinery.
+
+In [Looking for the Second Slit](https://andrekramer.substack.com/p/looking-for-the-second-slit) I tried to distinguish a mirror from a window. I can see how AI acts as a mirror. It’s just reflected two years of my thinking back to me. What would make it a window? What sort of boundary, if any, would give the machine a point of view of its own?
+
+I’m tempted to say that only one of us was surprised by the extra fire extinguisher. All I can vouch for is that I was.
+
+So in 2027 I’d like to see what one individual can usefully do about agency, learning and AI safety. I have a [small example](https://andrekramermsc.substack.com/p/a-difference-to-whom) of two learners that give the same answer today. Give them the same lesson tomorrow and, on average, one improves and the other gets worse. Could I have spotted the difference before giving the lesson?
+
+There’s also the question of how much time I should spend on AI and how much with Loki and other later life pursuits. In January 2025, at the end of a fairly earnest statement of my position on AI safety, I [gave Loki a footnote](https://andrekramermsc.substack.com/p/computer-love).
+
+Perhaps I got the order of importance wrong there too.
+
+Andre
+
+
+
+
+*I asked OpenAI’s Codex (ChatGPT-6.3-Astra) to read the three Substacks, the book and some of the work on GitHub. [The question that came back](https://github.com/andrekramer/meaning-making-machines/tree/main/review-2026) includes notes on all 162 posts and each chapter of the book. Codex also helped draft this post.*
+
