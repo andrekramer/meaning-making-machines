@@ -1,10 +1,12 @@
 Andre's Baccalaureus in Arte Ingeniaria
 
 
+
+
 I think I owe us an explanation
 Two years looking for meaning in the age of AI, and a change of mind about consciousness I hadn’t bargained for.
 Andre Kramer
-4 minutes ago
+5 hours ago
 
 
 
@@ -28,7 +30,7 @@ All the same, I think I’ve changed my mind. To explain why that surprises me I
 Opa’s index finger
 When I was studying Computer Engineering in the 1980s my grandfather used to ask me how computers worked. We’d discuss what would happen to people whose work could be automated. I can still see [Opa Werner’s index finger](https://andrekramermsc.substack.com/p/ai-dialectics) in the air as he reminded me of the dialectic. Thesis, antithesis, synthesis.
 
-Some forty years later I was trying to get a computer to do the dialectic for me. This time the job in question was mine or at least one half.
+Some forty years later I was trying to get a computer to do the dialectic for me. This time the job in question was mine or at least the part I loved: arch and coding.
 
 I started two Substacks on 2 December 2024. On the technical one I was going to follow the rapid development of AI. I thought it had become the most important question facing us. What could one software engineer usefully do about it? On the personal one I mentioned individuation, in Jung’s sense. I was quite open to changing as I got old.
 
@@ -94,6 +96,9 @@ I asked Codex to read back over these two years of blogging. That was the title 
 This time I objected. I thought the biggest change worth recording had been in me.
 
 Of course I now have an [AI review](https://github.com/andrekramer/meaning-making-machines/tree/main/review-2026) agreeing with me about that. You can see the problem.
+
+Fortunately, with the maths I could do rather better than ask another AI if we were right. In December, with AI’s help, I ended up proving a handful of theorems about memory, checked by Lean, a formal proof assistant. We established, under certain assumptions, exactly how much a learner must remember before it knows which question it will be asked, and how to distinguish what it has forgotten from what it never observed. Possibly rather minor mathematical results, but quite an extraordinary development in AI from my perspective as a lifetime software engineer.
+
 
 Meanwhile the machines kept overtaking my expectations, particularly in programming and most recently maths. I’d been looking for something that might limit it. Perhaps it lacked a stable self? Then I found myself working out how a learner might acquire some of that stability. I’d hoped it might make AI safer. It could equally well make an undesirable aim harder to dislodge.
 
