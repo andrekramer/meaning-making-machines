@@ -2,7 +2,7 @@
 
 [A retrospective from my Substacks](https://andrekramermsc.substack.com/p/i-think-i-owe-us-an-explanation)
 
-#The Becoming Meaning Making Machines Book
+# The Becoming Meaning Making Machines Book
 
 Recursive Minds and the Alchemy of Opposites
   
