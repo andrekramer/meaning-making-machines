@@ -9,6 +9,8 @@ And in doing so, becoming what it never was.”
   
 [The question that came back — two years of finding meaning in the age of AI, 2024–2026](review-2026/)
 
+[A retrospective from my Substacks](https://andrekramermsc.substack.com/p/i-think-i-owe-us-an-explanation)
+
 [Cover](becoming-meaning-making-machines-cover.png)   
      
 [The book on GitHub](Meaning-Making%20Machines.pdf)   
