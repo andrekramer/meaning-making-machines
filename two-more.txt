@@ -1,0 +1,123 @@
+Andre's Baccalaureus in Arte Ingeniaria
+
+
+
+
+Two more in the same direction
+Minecraft, Wittgenstein and a couple of things I got wrong about learning
+Andre Kramer
+4 hours ago
+
+Having asked AI to review two years of my writing, I remembered something I’d apparently neglected to write down. What had frightened me sufficiently to spend two years on it in the first place?
+
+I’d worked on reinforcement learning in video games at Microsoft, where one of my jobs was helping to maintain Project Malmo. Malmo gave researchers a way of letting an AI loose in Minecraft.
+
+When I later saw large language models being combined with reinforcement learning, I thought that between them they could probably beat our Minecraft. I can’t put an exact date on that thought. I do remember the “Oh, sh*t” moment with OpenAI’s o1 and wondering where on earth the game ended.
+
+I was explaining this to an AI the other day when it told me they’d done it.
+
+Who lost that game?
+On 15 October 2026 a team at Google DeepMind reported beating the Ender Dragon. Four Gemini agents took 27 hours and 14 minutes to do it. Between them they wrote 2,783 programs and died 605 times.
+
+Microsoft, of course, still owns Minecraft.
+
+The bit I’d have liked to have seen happened less than two hours in. One agent placed the last block of obsidian in a portal. Two seconds later another lit it.
+
+Wittgenstein’s Rosetta Stone
+In §2 of his Philosophical Investigations, Wittgenstein gives a builder and his assistant a language of four words. Block, pillar, slab, beam. The builder calls for a slab and the assistant brings one.
+
+It turns out that in 2019 researchers had extended Malmo to study what two people say to one another when building something in Minecraft. They called the players the Architect and the Builder. One of their examples of an instruction was “two more in the same direction”.
+
+Two more what? Which direction?
+
+Look at what we’ve just been doing.
+
+That’s what I mean by Wittgenstein’s Rosetta Stone. You can read the same little piece of a shared history in the chat and in the blocks the players have put down. And you can see what the Builder took the Architect to mean by looking at the next two blocks.
+
+Wittgenstein points to the right end of a row of three blocks. “Two more in the same direction.” The Minecraft Builder stands ready with a block.
+
+
+My fear was that a machine with access to enough of our language games could make a very good start in any number of them. Give it some way to act, find out how it got on and try again. I’d spent much of my working life in just such a game. Write a program, compile it, run it and see what breaks.
+
+Sometimes I was even called the Architect.
+
+I still think I got the general direction right. I underestimated the speed. But I nearly made a rather familiar mistake in claiming this particular victory.
+
+How much had we given them?
+The agents used Mineflayer, a programming interface that could tell them, amongst other things, which blocks lay behind solid rock. They already knew a good deal about Minecraft from their training. They played on Easy. The paper describes one run. But hats off.
+
+I’d started with a hunch about language models and reinforcement learning. What I’d just read was an account of four coding agents writing and debugging programs as they went along. I know from personal experience that a programmer can learn quite a lot from a failed run. How much credit could I give reinforcement learning for this particular success? The run couldn’t tell me.
+
+In an earlier Minecraft project, Auto MC-Reward, the language model had a job I find at least as interesting. It helped write and revise the reward function for the agent being trained. In other words, it had a say in what counted as progress.
+
+I have some sympathy for anyone who gets carried away at this point.
+
+In October 2025 we reported a result from a little test of our own. On combinations we’d set aside for testing, accuracy had gone up from 6% to 58%. “Small tweak, big gains.”
+
+Suppose the last word before the instruction NOT is hot. In our little world the answer is cold. I wanted the network to consider the alternative, so we gave it a second view of the sequence. And what word did our program put in the corresponding position?
+
+Cold.
+
+I can hear myself objecting that this was the whole point of the duals. Quite. If I know something useful about the world I’d be inclined to put it into the program too. The network still had to learn when to use it.
+
+But we’d supplied the dictionary of opposites, given the dual network extra practice on combinations excluded from ordinary training and changed how we combined and calibrated the answers. We’d called the shift of attention between the two views a rotation. I’d given that rotation rather a lot of the credit.
+
+Three weeks later I wrote that the R-rule discovered its own cooling schedule. Imagine a ball with enough momentum to get out of one hollow and settle in a deeper one. When does it decide to stop exploring?
+
+In our demonstration, after 300 steps. We’d told it. Oh dear.
+
+An afterthought on those 300 steps. As I remember it, I thought that if we let the ball explore for long enough it would find itself on the far side of the hill. In this run it did. After 300 steps we changed the rules of motion and gave it another 500 to settle. We checked afterwards that it had settled in the deeper hollow.
+
+I could see it had got over the hill. I’d drawn the hill. How was the ball to know it had explored enough?
+
+How far should I turn?
+By December I was trying to describe a minimal self in terms of a rotation. How far should I turn from my present view when I encounter some resistance to it? I’d made the size of the turn depend in part on how uncertain I was. I’d gone so far as to call that Bayesian by construction.
+
+Suppose I’m equally inclined to believe either of two explanations. You tell me something equally likely under both. I haven’t moved. Tell me instead something four times as likely under the first and I’m up to 80% in its favour. Same initial uncertainty. In the geometry I used in The Big Mill on the Hill, one turn is zero and the other is about 18 degrees.
+
+Where did I get the four from?
+
+The angle tells me how far I’ve turned. I still owe you an account of the evidence that persuaded me to turn that far. I can put the four into a program as easily as I put cold or 300 into one. It might take the learner a lifetime to find it out. And some of us might go on quoting it long after the world had changed.
+
+Did we learn anything?
+I’d still defend two of the passages the review queried. I meant them as analogies.
+
+The song we called cantus was my way of imagining Spinoza’s conatus, the striving to persist. My horse Loki might see the rhythm.
+
+And I’m fond of the Negator. Tell me what I’m going to do and I may take great pleasure in doing the opposite. Does that dispose of determinism? You might have been able to count on my doing just that. It fitted rather well into my Odyssey.
+
+An experiment gives me rather less poetic licence.
+
+By August 2026 we were asking whether a little route-finding agent benefited from being able to withhold its assent to a memory before acting on it. We discovered that the two agents we were comparing looked up their memories differently. Once we matched the retrieval and eligibility rules, the success rates were 79.230% with the extra check and 79.265% without it. We couldn’t detect a benefit or a penalty.
+
+I’m rather pleased with that result. We’d finally put ourselves in a position to find out how little difference one of our favourite ideas might make.
+
+Back to the Builder. Put down three identical blocks in a row, working from left to right. Now start again and put them down from right to left. Send me a screenshot of just the three blocks in each case.
+
+Same picture. Same instruction. “Two more in the same direction.”
+
+Which end do I add them to?
+
+The Builder smiles. Two freshly placed blocks are at the left end by Wittgenstein’s knee. He stares at them in puzzlement, still pointing right.
+
+
+I spent December working out with AI how much of a history you have to keep to answer certain questions you’ll be asked later.
+
+One of the things we proved in Lean is easy to state. Two histories can safely share a record if and only if no question on your list calls for opposite answers in the two cases.
+
+You can’t argue with the theorem. You can argue with the assumptions. I’ve assumed we agree on the question.
+
+Look at Wittgenstein’s finger. I’ve done it again. I’ve told you which way he wants me to go.
+
+Which way was I going?
+
+For that I’d have needed just one bit. Left or right.
+
+The first pair in our October dictionary is ('hot','cold'). The fifth is ('left','right').
+
+I wish I’d kept the date I first got worried about our language games.
+
+Andre, 24th December 2026
+
+Written with OpenAI’s Codex (ChatGPT-6.3-Astra). We went back to the published posts and the code behind them. The experiments stand as originally run.
+
